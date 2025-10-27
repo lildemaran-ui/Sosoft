@@ -9,7 +9,7 @@ export default function PaginaInicial () {
     
         /**Cabeçalho */
     <div className="overflow-y-auto ">
-      <div className="fixed w-full bg-blue-950/80 z-[50]  ">
+      <div className="fixed w-full bg-[blue-950/80] z-[50]  ">
         <nav className="flex  items-center justify-between  px-6 py-3 top-0  ">
             <img src={icontop} alt="Sosoft Logo" className="h-12 w-auto object-contain" />
           <div className="flex  gap-4">
